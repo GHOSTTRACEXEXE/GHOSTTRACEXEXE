@@ -1,26 +1,44 @@
-## Hi there 👋
 Hey, I'm an Aspiring Penetration Tester 👋
 
 Offensive Security | Penetration Testing | Red Teaming
 
-I'm a cybersecurity learner passionate about understanding how systems, networks, and web applications can be compromised and secured. Currently developing my skills through hands-on labs, practical exercises, and continuous learning.
+I'm a cybersecurity learner focused on offensive security, with practical experience through hands-on labs, vulnerable machines, and web security exercises.
 
 About Me
 
 - 🔐 Focused on Offensive Security and Penetration Testing.
-- 🌐 Interested in Network and Web Application Security.
-- 🖥️ Exploring Linux, Windows, and Active Directory.
-- 🎯 Working towards eJPT and CRTP certifications.
+- 🌐 Interested in Network Security and Web Application Security.
+- 🖥️ Learning Linux, Windows, and Active Directory security.
+- 🎯 Career Goals: Penetration Tester → Red Teamer.
+- 📜 Certification Goals: eJPT | CRTP.
 
-Tech Stack & Tools
+Technical Skills
 
-"Linux" "Windows" "Python" "SQL" "Nmap" "Burp Suite" "Gobuster" "FFUF" "Netcat" "Hydra" "Hashcat" "SQLmap"
+- Networking: TCP/IP, DNS, HTTP/HTTPS, SMB, Network Enumeration.
+- Web Security: SQLi, XSS, IDOR, SSRF, Path Traversal, File Uploads, Command Injection.
+- Linux: CLI, Enumeration, Privilege Escalation, Shells.
+- Windows & AD: Windows Enumeration, NTLM, Kerberos, Active Directory Fundamentals.
+- Programming: Python, SQL, HTML, JavaScript.
 
-Platforms
+Tools & Technologies
 
-- TryHackMe: Hands-on penetration testing and cybersecurity labs.
-- Hack The Box: Practical machines and penetration testing exercises.
-- PortSwigger Academy: Web application security and vulnerability labs.
+Reconnaissance & Enumeration
+"Nmap" "Gobuster" "FFUF" "Dirb"
+
+Web Security
+"Burp Suite" "cURL" "SQLmap" "Browser Developer Tools"
+
+Exploitation & Network
+"Netcat" "Hydra" "Hashcat" "Telnet"
+
+Environments
+"Kali Linux" "Linux" "Windows" "VMware Workstation" "HTB AttackBox"
+
+Hands-on Practice
+
+- TryHackMe: Linux, Windows, Active Directory, Networking and Penetration Testing labs.
+- Hack The Box: Starting Point machines and Penetration Testing Process.
+- PortSwigger Web Security Academy: Apprentice-level labs and web vulnerability practice.
 
 Current Focus
 
@@ -31,9 +49,4 @@ Current Focus
 
 ---
 
-Learning. Practicing. Breaking things in authorized environments. Understanding how to secure them.
-
-
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Continuous learning. Hands-on practice. Offensive security.
