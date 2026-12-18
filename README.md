@@ -20,19 +20,40 @@ Technical Skills
 - Windows & AD: Windows Enumeration, NTLM, Kerberos, Active Directory Fundamentals.
 - Programming: Python, SQL, HTML, JavaScript.
 
-Tools & Technologies
+🛠️ Tools & Technologies
 
 Reconnaissance & Enumeration
-"Nmap" "Gobuster" "FFUF" "Dirb"
+"Nmap" "Subfinder" "Katana" "FFUF" "Gobuster" "httpx"
 
-Web Security
-"Burp Suite" "cURL" "SQLmap" "Browser Developer Tools"
+Vulnerability Scanning
+"Nuclei" "WPScan"
 
-Exploitation & Network
-"Netcat" "Hydra" "Hashcat" "Telnet"
+Web Application Testing
+"Burp Suite" "SQLmap" "cURL" "Wappalyzer" "WhatWeb"
 
-Environments
-"Kali Linux" "Linux" "Windows" "VMware Workstation" "HTB AttackBox"
+Exploitation & Password Auditing
+"Metasploit" "Hydra" "Hashcat" "John the Ripper"
+
+Active Directory & Windows Enumeration
+"Impacket" "Kerbrute" "NetExec (NXC)" "CrackMapExec" "Responder" "Evil-WinRM"
+
+SMB Enumeration
+"smbclient" "smbmap" "enum4linux"
+
+Privilege Escalation
+"LinPEAS" "WinPEAS" 
+
+Network Analysis
+"Wireshark"
+
+Shell & Session Management
+"Netcat" "Penelope"
+
+Security Research
+"SearchSploit" "Cve2poc"
+
+Programming & Version Control
+"Python (Fundamentals)" "Git (Fundamentals)"
 
 Hands-on Practice
 
